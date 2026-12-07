@@ -4,6 +4,6 @@
 > Repo [alexandersisi/tact-landing-page](https://github.com/alexandersisi/tact-landing-page), Seite `/themen/<persönlicher-token>`,
 > erreichbar über den Button im Mood-Check.
 >
-> Sobald dort Migration `0015_topics_secure.sql` eingespielt ist, ist die Tabelle `topics` nicht mehr mit dem
-> anon-Key erreichbar. Diese Seite (`index.html`) lädt dann keine Themen mehr. Alle Themen und Stimmen bleiben
+> Seit Migration `0015_topics_secure.sql` (eingespielt 07.12.2026) ist die Tabelle `topics` nicht mehr mit dem
+> anon-Key erreichbar. `index.html` zeigt deshalb nur noch einen Hinweis auf den neuen Ort (alte Version in der Git-Historie). Alle Themen und Stimmen bleiben
 > erhalten (Sicherung in `topics_backup_0015`).
